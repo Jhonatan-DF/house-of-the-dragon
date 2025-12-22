@@ -46,6 +46,7 @@ main:after {
 }
 
 .conteudo {
+  
   color: #ffffff;
   display: flex;
   flex-direction: column;
